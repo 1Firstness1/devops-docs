@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес сайта: <https://1firstness1.github.io/devops-docs/>.
+
+[Контрольная ссылка](missing-page.md)
